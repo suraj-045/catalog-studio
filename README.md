@@ -1,12 +1,14 @@
 # Catalog Studio
 
-[Try the live demo](https://suraj-045.github.io/catalog-studio/) · [Sample spreadsheet](public/supplier.csv) · [Example Shopify export](portfolio/shopify-drafts.csv)
+[Download the standalone demo](https://github.com/suraj-045/catalog-studio/releases/latest) · [Sample spreadsheet](public/supplier.csv) · [Example Shopify export](portfolio/shopify-drafts.csv)
 
 Catalog Studio helps a merchant check supplier data before importing products into Shopify. Upload a CSV or Excel file, correct flagged listings, preview each size and download a CSV of ready products.
 
 ![Product catalog showing five ready products and four that need review](portfolio/Catalog.png)
 
 ## Try the sample in two minutes
+
+Download **Catalog-Studio.html** from the release assets and open it in a desktop browser. The sample and spreadsheet tools work offline. No setup or API key is required.
 
 The fictional Maison Vale collection has 10 supplier rows. Two sizes share one product title, giving 9 products. Four need review.
 
